@@ -14,11 +14,14 @@ http://www.eclipse.org/actf/downloads/tools/aDesigner/
 https://www.facebook.com/groups/AskDisabled4Everyone/
 https://contrastchecker.com/
 https://contrast-ratio.com/
+https://colourcontrast.cc/
 http://www.photoability.net/index.php
 https://www.bbc.co.uk/accessibility/
 https://www.bbc.co.uk/opensource/projects/bbc-a11y
 https://www.bbc.co.uk/accessibility/forproducts/guides/mobile/
 https://www.bbc.co.uk/academy/en/collections/designing-for-screen-readers
+https://www.udacity.com/course/web-accessibility--ud891
+https://shouldiuseanaccessibilityoverlay.com/
 
 ## Best practice
 WIP
